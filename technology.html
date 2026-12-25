@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Technology</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styling.css">
+</head>
+<body> 
+  <!-- Navbar: har page par same -->
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <div class="container-fluid px-3 px-lg-4">
+      <a class="navbar-brand" href="./index.html"><img src="./pic/logo.jpg" alt="Logo" class="nav-logo"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Shop</a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="./luxury-watches.html">Luxury Watches</a></li>
+              <li><a class="dropdown-item" href="./vintage-watches.html">Vintage Watches</a></li>
+              <li><a class="dropdown-item" href="./smart-watches.html">Smart Watches</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="./products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="./my-watches.html">Collection</a></li>
+          <li class="nav-item"><a class="nav-link active" href="./technology.html">Technology</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact Us</a></li>
+        </ul>
+        <form class="d-flex gap-2" role="search">
+          <input class="form-control nav-search" type="search" placeholder="Search">
+          <button class="btn btn-search" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Background video -->
+  <video class="bg-video" autoplay muted loop playsinline><source src="./luqman.mp4" type="video/mp4"></video>
+
+
+  <!-- Watch guide: har watch alag -->
+  <section class="container my-5">
+    <h4 class="section-title">Watch Guide</h4>
+    <div class="about-box">
+      <p class="lead text-center">A watch tells more than time. Each type is explained below.</p>
+      <!-- Quartz Watch -->
+      <div class="row g-4 align-items-center about-row">
+        <div class="col-md-5"><img class="about-img" src="./pic/rolex 22.jpg" alt="Quartz Watch"></div>
+        <div class="col-md-7">
+          <h3>Quartz Watch</h3><p>A simple, light and accurate watch for people who want no fuss.</p>
+          <p><b>How it works:</b> The battery makes a quartz crystal vibrate, which keeps the time.</p><p><b>Best for:</b> Students, office and daily use.</p><p><b>Care:</b> Replace a flat battery promptly.</p>
+        </div>
+      </div>
+      <!-- Automatic Watch -->
+      <div class="row g-4 align-items-center about-row flex-md-row-reverse">
+        <div class="col-md-5"><img class="about-img" src="./pic/rolex 20.jpg" alt="Automatic Watch"></div>
+        <div class="col-md-7">
+          <h3>Automatic Watch</h3><p>No battery inside. It blends old craft with modern build.</p>
+          <p><b>How it works:</b> Wrist movement turns a rotor that winds the spring.</p><p><b>Best for:</b> People who wear a watch every day.</p><p><b>Care:</b> If it stops after a few days, wind it and reset the time.</p>
+        </div>
+      </div>
+      <!-- Chronograph Watch -->
+      <div class="row g-4 align-items-center about-row">
+        <div class="col-md-5"><img class="about-img" src="./pic/product 1.jpg" alt="Chronograph Watch"></div>
+        <div class="col-md-7">
+          <h3>Chronograph Watch</h3><p>Tells the time and works as a stopwatch.</p>
+          <p><b>How it works:</b> Side buttons start, stop and reset the stopwatch.</p><p><b>Best for:</b> Sports and anyone who times things.</p><p><b>Care:</b> Do not press the buttons underwater unless the maker allows it.</p>
+        </div>
+      </div>
+      <!-- Skeleton Watch -->
+      <div class="row g-4 align-items-center about-row flex-md-row-reverse">
+        <div class="col-md-5"><img class="about-img" src="./pic/rolex 18.jpg" alt="Skeleton Watch"></div>
+        <div class="col-md-7">
+          <h3>Skeleton Watch</h3><p>An open-dial watch that shows its inner parts.</p>
+          <p><b>How it works:</b> Usually mechanical, powered by a spring and gears.</p><p><b>Best for:</b> Weddings, parties and special occasions.</p><p><b>Care:</b> Protect it from drops and knocks.</p>
+        </div>
+      </div>
+      <!-- Day-Date Watch -->
+      <div class="row g-4 align-items-center about-row">
+        <div class="col-md-5"><img class="about-img" src="./pic/rolex 16.jpg" alt="Day-Date Watch"></div>
+        <div class="col-md-7">
+          <h3>Day-Date Watch</h3><p>Shows the day and date on the dial.</p>
+          <p><b>How it works:</b> Internal gears change the day and date around midnight.</p><p><b>Best for:</b> Office and business wear.</p><p><b>Care:</b> Do not set the date between 9 pm and 3 am.</p>
+        </div>
+      </div>
+      <!-- Smart Watch -->
+      <div class="row g-4 align-items-center about-row flex-md-row-reverse">
+        <div class="col-md-5"><img class="about-img" src="./pic/clock banner.jpg" alt="Smart Watch"></div>
+        <div class="col-md-7">
+          <h3>Smart Watch</h3><p>A digital watch that pairs with your phone.</p>
+          <p><b>How it works:</b> Runs on a rechargeable battery and Bluetooth.</p><p><b>Best for:</b> Fitness fans and anyone who wants notifications.</p><p><b>Care:</b> Use the correct charger.</p>
+        </div>
+      </div>
+      <h3 class="text-center mt-5 mb-4">How to choose a watch</h3>
+      <div class="row g-4">
+        <div class="col-md-4"><h5>Purpose</h5><p>Pick a simple watch for daily use and a tough one for sports.</p></div>
+        <div class="col-md-4"><h5>Size</h5><p>A smaller dial suits a slim wrist.</p></div>
+        <div class="col-md-4"><h5>Strap</h5><p>Leather looks formal; steel is hard-wearing.</p></div>
+      </div>
+      <h3 class="text-center mt-5 mb-4">Watch care</h3>
+      <div class="row g-4">
+        <div class="col-md-4"><h5>Cleaning</h5><p>Wipe with a soft, dry cloth.</p></div>
+        <div class="col-md-4"><h5>Water</h5><p>Check water resistance before getting it wet.</p></div>
+        <div class="col-md-4"><h5>Storage</h5><p>Keep it boxed, away from sun and magnets.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer: har page par same -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4"><h6>About Us</h6><p>Luxury, vintage and smart watches. Order by phone.</p></div>
+        <div class="col-6 col-md-4"><h6>Quick Links</h6><a href="./contact.html">Contact Us</a><a href="./index.html">Home</a><a href="./products.html">Products</a><a href="./about.html">About Us</a></div>
+        <div class="col-6 col-md-4"><h6>Contact</h6><a href="tel:033595440">033595440</a><a href="tel:092839819">092839819</a></div>
+      </div>
+      <div class="footer-bottom">© 2026 My Website. All rights reserved. Your visits: <span id="count">0</span></div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>

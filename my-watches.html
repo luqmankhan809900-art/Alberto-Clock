@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Watches</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styling.css">
+</head>
+<body>
+  <!-- Navbar: har page par same -->
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <div class="container-fluid px-3 px-lg-4">
+      <a class="navbar-brand" href="./index.html"><img src="./pic/logo.jpg" alt="Logo" class="nav-logo"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="./index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Shop</a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="./luxury-watches.html">Luxury Watches</a></li>
+              <li><a class="dropdown-item" href="./vintage-watches.html">Vintage Watches</a></li>
+              <li><a class="dropdown-item" href="./smart-watches.html">Smart Watches</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="./products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link active" href="./my-watches.html">Collection</a></li>
+          <li class="nav-item"><a class="nav-link" href="./technology.html">Technology</a></li>
+          <li class="nav-item"><a class="nav-link" href="./about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact Us</a></li>
+        </ul>
+        <form class="d-flex gap-2" role="search">
+          <input class="form-control nav-search" type="search" placeholder="Search">
+          <button class="btn btn-search" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Background video -->
+  <video class="bg-video" autoplay muted loop playsinline><source src="./luqman.mp4" type="video/mp4"></video>
+
+  <!-- Watches cards -->
+  <section class="container my-5">
+    <h4 class="section-title">Our Watches</h4>
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 1.jpg" class="card-img-top" alt="Black Chronograph"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Black Chronograph</h5>
+            <p class="card-text">Black steel with red details</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 650000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 2 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 2.jpg" class="card-img-top" alt="Red Skeleton"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Red Skeleton</h5>
+            <p class="card-text">Open dial, rubber strap</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 900000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 3 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 3.jpg" class="card-img-top" alt="Dragon Art"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Dragon Art</h5>
+            <p class="card-text">Dragon design on a blue dial</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 1500000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 4 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 4.jpg" class="card-img-top" alt="Golden Skeleton"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Golden Skeleton</h5>
+            <p class="card-text">Open dial, two-tone bracelet</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 750000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 5 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 5.jpg" class="card-img-top" alt="Gold Emblem"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Gold Emblem</h5>
+            <p class="card-text">Gold case, black strap</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 950000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 6 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 6.jpg" class="card-img-top" alt="Bronze Skeleton"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Bronze Skeleton</h5>
+            <p class="card-text">Bold open-dial design</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 1100000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 7 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 7.jpg" class="card-img-top" alt="Moon Phase"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Moon Phase</h5>
+            <p class="card-text">Steel bracelet with moon display</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 1200000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 8 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 8.jpg" class="card-img-top" alt="Executive Gold"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Executive Gold</h5>
+            <p class="card-text">Black dial, two-tone bracelet</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 550000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 9 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 9.jpg" class="card-img-top" alt="Blue Diver"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Blue Diver</h5>
+            <p class="card-text">Blue bezel, mesh bracelet</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 1000000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 10 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 10.jpg" class="card-img-top" alt="Black Sunray"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Black Sunray</h5>
+            <p class="card-text">Patterned dial with day and date</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 600000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 11 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 11.jpg" class="card-img-top" alt="Ice Blue Day-Date"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Ice Blue Day-Date</h5>
+            <p class="card-text">Light blue dial, steel bracelet</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 1400000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 12 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 12.jpg" class="card-img-top" alt="Celestial"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Celestial</h5>
+            <p class="card-text">Artistic dial, leather strap</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 1600000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 13 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 13.jpg" class="card-img-top" alt="Royal Gold"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Royal Gold</h5>
+            <p class="card-text">Gold finish with detailed dial</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 700000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 14 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 14.jpg" class="card-img-top" alt="Crystal Blue"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Crystal Blue</h5>
+            <p class="card-text">Blue dial, sparkling bezel</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 850000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 15 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 15.jpg" class="card-img-top" alt="Classic Datejust"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Classic Datejust</h5>
+            <p class="card-text">White dial, two-tone bracelet</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 1300000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 16 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 16.jpg" class="card-img-top" alt="Galaxy Wheel"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Galaxy Wheel</h5>
+            <p class="card-text">Colourful moving-part dial</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 2000000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 17 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 17.jpg" class="card-img-top" alt="Deep Sea"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Deep Sea</h5>
+            <p class="card-text">Blue dial, steel and gold</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 1250000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 18 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 18.jpg" class="card-img-top" alt="Brown Leather"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Brown Leather</h5>
+            <p class="card-text">Black dial, leather strap</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 500000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 19 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 19.jpg" class="card-img-top" alt="Rose Chronograph"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Rose Chronograph</h5>
+            <p class="card-text">Rose gold with blue dial</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 1150000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 20 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image/lexury 20.jpg" class="card-img-top" alt="Sky Sport"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Sky Sport</h5>
+            <p class="card-text">Sky blue strap, sparkling case</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 900000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 21 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><span class="badge-tag">New</span><img src="./pic/rolex 11.jpg" class="card-img-top" alt="Classic Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Classic Watch</h5>
+            <p class="card-text">Simple and elegant design</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 500999</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 22 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 3.jpg" class="card-img-top" alt="Royal Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Royal Watch</h5>
+            <p class="card-text">A grand look for every occasion</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 500000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 23 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><span class="badge-tag">Hot</span><img src="./pic/rolex 4.jpg" class="card-img-top" alt="Sport Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Sport Watch</h5>
+            <p class="card-text">Strong body for daily use</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 600000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 24 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 5.jpg" class="card-img-top" alt="Unique Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Unique Watch</h5>
+            <p class="card-text">A one-of-a-kind dial</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 7000000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 25 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/clock @.jpg" class="card-img-top" alt="Beautiful Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Beautiful Watch</h5>
+            <p class="card-text">Beautiful, stylish design</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 600000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 26 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 16.jpg" class="card-img-top" alt="Premium Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Premium Watch</h5>
+            <p class="card-text">Premium look with a comfortable strap</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 800000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 27 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 7.jpg" class="card-img-top" alt="Slim Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Slim Watch</h5>
+            <p class="card-text">Light and slim body</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 500000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 28 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 8.jpg" class="card-img-top" alt="Office Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Office Watch</h5>
+            <p class="card-text">Ideal for the office</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 500000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 29 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 9.jpg" class="card-img-top" alt="Party Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Party Watch</h5>
+            <p class="card-text">For parties and weddings</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 500000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 30 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 10.jpg" class="card-img-top" alt="Daily Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Daily Watch</h5>
+            <p class="card-text">Made for everyday wear</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 500000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 31 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 12.jpg" class="card-img-top" alt="Gift Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Gift Watch</h5>
+            <p class="card-text">A thoughtful gift</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 500000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 32 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 13.jpg" class="card-img-top" alt="Modern Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Modern Watch</h5>
+            <p class="card-text">Fresh, modern style</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 500000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 33 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 14.jpg" class="card-img-top" alt="Blue Gold"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Blue Gold</h5>
+            <p class="card-text">Blue dial, two-tone bracelet</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 900000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 34 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 18.jpg" class="card-img-top" alt="Skeleton"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Skeleton</h5>
+            <p class="card-text">Open dial design</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 950000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 35 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 20.jpg" class="card-img-top" alt="Ocean Blue"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Ocean Blue</h5>
+            <p class="card-text">Blue bezel, steel and gold</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 1000000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 36 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 21.jpg" class="card-img-top" alt="Blue Stone"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Blue Stone</h5>
+            <p class="card-text">Stone-style dial</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 750000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 37 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 23.jpg" class="card-img-top" alt="Galaxy"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Galaxy</h5>
+            <p class="card-text">Starry dial, mesh strap</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 600000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 38 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 24.jpg" class="card-img-top" alt="Emerald"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Emerald</h5>
+            <p class="card-text">Green dial, leather strap</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 1200000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 39 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 25.jpg" class="card-img-top" alt="Purple Crystal"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Purple Crystal</h5>
+            <p class="card-text">Crystal-cut dial</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 700000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Card 40 -->
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./pic/rolex 15.jpg" class="card-img-top" alt="Silver Gold"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Silver Gold</h5>
+            <p class="card-text">Classic two-tone style</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Rs. 800000</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/atch%206.jpg" class="card-img-top full-pic" alt="Sunset Diver"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Sunset Diver</h5>
+            <p class="card-text">Dark dial diver on a beach</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/atch%209.jpg" class="card-img-top" alt="White Dial Chronograph"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">White Dial Chronograph</h5>
+            <p class="card-text">Steel case with black bezel</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%201.jpg" class="card-img-top full-pic" alt="Black Gold Chronograph"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Black Gold Chronograph</h5>
+            <p class="card-text">Dark dial with gold details</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%202.jpg" class="card-img-top full-pic" alt="Teal Night Chronograph"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Teal Night Chronograph</h5>
+            <p class="card-text">Blue-green dial, leather strap</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%203.jpg" class="card-img-top full-pic" alt="Green Field Chronograph"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Green Field Chronograph</h5>
+            <p class="card-text">Matte face with fabric strap</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%204.jpg" class="card-img-top full-pic" alt="Classic Steel Chronograph"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Classic Steel Chronograph</h5>
+            <p class="card-text">Grey dial with steel bracelet</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%205.jpg" class="card-img-top full-pic" alt="Golden Pair"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Golden Pair</h5>
+            <p class="card-text">Two gold watches, two dials</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%207.jpg" class="card-img-top full-pic" alt="Deep Black Diver"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Deep Black Diver</h5>
+            <p class="card-text">Black bezel and steel strap</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%208.jpg" class="card-img-top full-pic" alt="Coin Black Diver"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Coin Black Diver</h5>
+            <p class="card-text">Black dial with steel band</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%2010.jpg" class="card-img-top full-pic" alt="Green Dial Gold"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Green Dial Gold</h5>
+            <p class="card-text">Gold bracelet with green face</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%2011.jpg" class="card-img-top full-pic" alt="Red Light Classic"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Red Light Classic</h5>
+            <p class="card-text">Black dial, silver case</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%2012.jpg" class="card-img-top" alt="Gold Sport Chronograph"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Gold Sport Chronograph</h5>
+            <p class="card-text">Black rubber strap, gold case</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%2013.jpg" class="card-img-top full-pic" alt="Rainbow Bezel Chronograph"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Rainbow Bezel Chronograph</h5>
+            <p class="card-text">Colourful bezel, black strap</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%2014.jpg" class="card-img-top full-pic" alt="Night Rock Classic"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Night Rock Classic</h5>
+            <p class="card-text">Black dial on steel bracelet</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%2015.jpg" class="card-img-top" alt="Crystal Skeleton"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Crystal Skeleton</h5>
+            <p class="card-text">Clear case showing the gears</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%2016.jpg" class="card-img-top full-pic" alt="Ivory Gold Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Ivory Gold Watch</h5>
+            <p class="card-text">Light dial with stone bezel</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%2017.jpg" class="card-img-top" alt="All Black Chronograph"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">All Black Chronograph</h5>
+            <p class="card-text">Black case, coloured sub-dials</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch18.jpg" class="card-img-top" alt="Open Gear Skeleton"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Open Gear Skeleton</h5>
+            <p class="card-text">Close view of the moving parts</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%2019.jpg" class="card-img-top" alt="Silver Day-Date"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Silver Day-Date</h5>
+            <p class="card-text">Day and date on a silver dial</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card product-card h-100">
+          <div class="product-img-wrap"><img src="./image%202/watch%2020.jpg" class="card-img-top" alt="Rose Gold Travel Watch"></div>
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Rose Gold Travel Watch</h5>
+            <p class="card-text">Two time zone style bezel</p>
+            <div class="d-flex justify-content-between align-items-center mt-auto">
+              <span class="price">Price on call</span>
+              <button type="button" class="btn btn-buy" data-bs-toggle="modal" data-bs-target="#buyModal">BUY</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer: har page par same -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4"><h6>About Us</h6><p>Luxury, vintage and smart watches. Order by phone.</p></div>
+        <div class="col-6 col-md-4"><h6>Quick Links</h6><a href="./contact.html">Contact Us</a><a href="./index.html">Home</a><a href="./products.html">Products</a><a href="./about.html">About Us</a></div>
+        <div class="col-6 col-md-4"><h6>Contact</h6><a href="tel:033595440">033595440</a><a href="tel:092839819">092839819</a></div>
+      </div>
+      <div class="footer-bottom">© 2026 My Website. All rights reserved. Your visits: <span id="count">0</span></div>
+    </div>
+  </footer>
+  <!-- Modal: BUY dabane par card ki detail -->
+  <div class="modal fade" id="buyModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title"></h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+        <div class="modal-body text-center"><img class="modal-img" src="" alt=""><p class="modal-text mt-3"></p><span class="price"></span></div>
+        <div class="modal-footer"><button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button><a class="btn btn-buy" href="tel:033595440">Call to Order</a></div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
